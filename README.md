@@ -13,10 +13,10 @@
 
 ## 作品
 
-- **一頁式小店網站**：店家介紹、菜單／服務、聯絡方式與 LINE 連結的一頁式網站
-- **JS 線上點餐**：使用 JavaScript 製作的線上點餐／購物車練習作品
-- **Python 銷售報表**：使用 Python 整理與統計銷售資料的報表工具
-- **C++ 訂單管理系統**：使用 C++ 製作的訂單新增、查詢與管理程式
+- [**一頁式小店網站**](https://github.com/EMPEROR259732/shop-landing)：店家介紹、菜單／價格、營業時間、地圖聯絡與 RWD 的一頁式網站
+- [**JS 線上點餐**](https://github.com/EMPEROR259732/js-shop-order)：使用 JavaScript 製作的線上點餐／購物車練習作品，即時計算總價
+- [**Python 銷售報表**](https://github.com/EMPEROR259732/python-sales-report)：使用 Python 自動統計銷售總額、平均與熱銷商品
+- [**C++ 訂單管理系統**](https://github.com/EMPEROR259732/cpp-order-system)：使用 C++ 製作的訂單新增、查詢、刪除與營收統計程式
 
 ## 接案服務
 
